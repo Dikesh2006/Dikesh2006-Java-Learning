@@ -1,0 +1,4 @@
+//multiple inharitance
+class c {
+    
+}
