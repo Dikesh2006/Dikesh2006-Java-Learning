@@ -12,10 +12,10 @@ class child extends parent{
     public static void main(String[] args) {
         // parent a = new parent();
         // child b = new child();
-        // parent c = new child();
+        parent c = new child();
         // a.m1();
         // b.m1();
-        // c.m1();
+        c.m1();
        
         
     }
