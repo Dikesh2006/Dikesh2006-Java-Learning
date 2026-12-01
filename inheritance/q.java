@@ -1,5 +1,6 @@
 //method hiding
 class parent {
+    
     static void m1(){
         System.out.println("parent class in m1()");
     }

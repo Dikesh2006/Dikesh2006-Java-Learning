@@ -1,4 +1,4 @@
-//interphash in meltipsl inheritasnce
+//"interface in multiple inheritance"
  interface father {
     void gardening();
 }
