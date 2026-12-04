@@ -11,7 +11,7 @@ I am learning Java programming and practicing coding problems daily to improve m
 - Goal: Full Stack Developer
 - Currently Learning: Java and DSA
 
-## Topics Covered
+## Topics Covere
 
 - Java Basics
 - Variables and Data Types
@@ -28,7 +28,7 @@ I am learning Java programming and practicing coding problems daily to improve m
 - Encapsulation
 - Abstraction
 
-## My Goal
+## My Goa
 
 - Practice Java daily
 - Improve logic building
