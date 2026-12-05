@@ -13,5 +13,20 @@ class ArrayList3 {
         //add
         list.add(2,"pant");
         System.out.println(list);
+        //get
+        System.out.println(list.get(2));
+        System.out.println(list);
+        //set
+        list.set(5, "vaibhav");
+        System.out.println(list);
+        // remove
+        list.remove(0);
+        System.out.println(list);
+        //remove value
+        list.remove("rinku");
+        System.out.println(list);
+
+        //index value
+        System.out.println(list.indexOf("sachin"));
     }
 }
