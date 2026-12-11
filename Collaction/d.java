@@ -1,6 +1,6 @@
 import java.util.LinkedList;
 
-public class Main {
+ class d {
     public static void main(String[] args) {
 
         LinkedList<Integer> list = new LinkedList<>();
