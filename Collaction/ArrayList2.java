@@ -12,7 +12,7 @@ class ArrayList2 {
         System.out.println("without remove Array - "+c);
             c.remove(20);
             System.out.println("size of ArrayList - "+c.size());
-            System.out.println(c);
+             System.out.println(c);
         };
     }
 

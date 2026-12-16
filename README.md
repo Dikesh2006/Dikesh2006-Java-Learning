@@ -28,7 +28,7 @@ I am learning Java programming and practicing coding problems daily to improve m
 - Encapsulation
 - Abstraction
 
-## My Goa
+## My Goal
 
 - Practice Java daily
 - Improve logic building
