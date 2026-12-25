@@ -1,7 +1,6 @@
 import java.util.Arrays;
-
 class Test{
-    public static char MaxOccuringCharactor(String str) {
+ public static char MaxOccuringChar(String str) {
         int n =str.length();
         int MaxFrequency=1;
         char result=str.charAt(0);
@@ -32,6 +31,6 @@ class Test{
         return result;
     }
     public static void main(String[] args) {
-        System.out.println(MaxOccuringCharactor("banana"));
+        System.out.println(MaxOccuringChar("banana"));
     }
 }
