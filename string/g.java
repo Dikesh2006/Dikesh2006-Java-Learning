@@ -3,7 +3,6 @@
 class g {
 
     public static String longestPalindrome(String s) {
-
         int start = 0;
         int end = 0;
 
@@ -32,6 +31,7 @@ class g {
             left--;
             right++;
         }
+
 
         return right - left - 1;
     }
